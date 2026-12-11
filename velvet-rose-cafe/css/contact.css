@@ -1,0 +1,23 @@
+/* ===== Book a table page ===== */
+.contact-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:start}
+.form-card{background:#fff;padding:34px;border-radius:24px;box-shadow:var(--shadow)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.field{margin-bottom:18px}
+.field label{display:flex;justify-content:space-between;font-weight:600;color:var(--wine);margin-bottom:6px}
+#charCount{font-weight:400;color:#9a6a78;font-size:.9rem}
+.field input,.field textarea{width:100%;padding:12px 16px;border:2px solid var(--blush);border-radius:12px;font:inherit;background:var(--blush);transition:border-color .25s,background .25s}
+.field input:focus,.field textarea:focus{outline:none;border-color:var(--pink-deep);background:#fff}
+.field input.invalid{border-color:#C2185B;animation:shake .4s}
+@keyframes shake{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.stepper{display:flex;align-items:center;gap:10px;max-width:200px}
+.stepper button{width:44px;height:44px;border-radius:50%;border:0;background:var(--pink);color:var(--wine-dark);font-size:1.4rem;cursor:pointer;transition:transform .2s}
+.stepper button:active{transform:scale(.88)}
+.stepper input{text-align:center;font-weight:700}
+.form-error{color:#C2185B;font-weight:600;min-height:1.5em}
+.alert{padding:14px 18px;border-radius:12px;margin-bottom:22px;font-weight:600;animation:fadeUp .5s}
+.alert.success{background:#E8F6EC;color:#1E6B3A}
+.alert.error{background:#FDE4EA;color:#9B1239}
+.info h2{font-size:2rem;margin-bottom:16px}
+.info td:first-child{font-weight:600;color:var(--wine);white-space:nowrap}
+.more-link{display:inline-block;margin-top:14px;color:var(--pink-deep);font-weight:600}
+@media (max-width:820px){.contact-grid,.row{grid-template-columns:1fr}.form-card{padding:24px}}
